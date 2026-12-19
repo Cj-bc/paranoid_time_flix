@@ -17,9 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out
-        uses: actions/checkout@v5
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
 
       - name: Routine review
-        uses: Cj-bc/flix-pr-review@v1.0.0
+        uses: Cj-bc/flix-pr-review@de04f9220fb933f5a7b8d7868f02bc7815f30eb4 # v1.0.0
